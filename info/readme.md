@@ -39,7 +39,7 @@ Do your best to publish as much as is appropriate for your field in reputable jo
 * Number of publications: At least 1 is a good start if you are close to finishing your PhD, then 1 per postdoc. In more computational fields, this number might be much higher, and in more theory-heavy fields, this number might be much lower, so again consult with others in your field to get a good sense of what is appropriate.
 
 ## Teaching
-Develop significant teaching experience leading recitaitons or lectures.
+Develop significant teaching experience leading recitations or lectures.
 * Save evaluations from each course (evaluations should be administered by the university and **not** by a third party, e.g., RateMyProfessors). "Plenty" is also field-dependent, so ask around.
 * For some frame of reference, I taught the equivalent of 3 recitations per semester (where 2 recitations were viewed as equal to 1 lecture) and one lecture every Summer.
 * I happened to teach less as a postdoc, on the order of at most 1 lecture per semester, and was told by a pure mathematician that this is generally not enough teaching if I am competing for TT positions in math departments. So I sought more teaching assignments (note that I have seen evidence of actively seeking out additional teaching as viewed positively in TT hiring committees).
@@ -81,11 +81,11 @@ These are broad suggestions for both math postdoc and faculty interviews, includ
   * Ask early and often from diverse sources (in age, experience, and field) to get a sense of what advice might be more useful than others.
   * [The Professor is In](https://theprofessorisin.com) is a phenomenal blog that contains great information about what to expect and how to act during interviews. This blog helped me more than anything to prepare for interviews in my final application cycle.
 
-* **Meet baseline expectations**. These are like sanity checks for the people intervewing you -- are you capable of doing the absolute minimum?
+* **Meet baseline expectations**. These are like sanity checks for the people interviewing you -- are you capable of doing the absolute minimum?
   * Talk slides should be at least reasonably polished, and the talk itself should be at least reasonably well practiced. The level of a standard conference talk is probably okay, but it can only help to practice more.
-  * Dress appropriately. A basic suit/tie combo should be enough, but make sure it fits okay. It doesn't have to be perfectly tailored, but shouldn't be super ill-fitting either. It also doesn't have to be expensive (my suit jacket, slacks, collard long-sleeve shirt, and tie all together easily cost less than $200 total. It may be even less expensive to rent).
+  * Dress appropriately. A basic suit/tie combo should be enough, but make sure it fits okay. It doesn't have to be perfectly tailored, but shouldn't be super ill-fitting either. It also doesn't have to be expensive (my suit jacket, slacks, collared long-sleeve shirt, and tie all together easily cost less than $200 total. It may be even less expensive to rent).
   * Show up on time. If it takes 10 minutes to walk somewhere, add a 5 minute buffer. If it takes 30 minutes to drive somewhere, add a 10 minute buffer. There will be stairs to climb, there will be unexpected stops and detours, there will be unexpected issues with parking. If you are lucky and show up early, then good! Mess around on your phone a bit.
-  * Also see the "Anecdoes on what NOT to do" subsection below.
+  * Also see the "Anecdotes on what NOT to do" subsection below.
 * Show off **soft skills**.
   * Show genuine interest in each and every member of faculty, staff, and administration, no matter how they act or what they look like.
   * Make small talk, listen carefully.
@@ -93,16 +93,16 @@ These are broad suggestions for both math postdoc and faculty interviews, includ
   * It is okay if you handle social situations differently. This list is only how I operate in interviews.
 
 * My strategy: **Never run out of questions.**
-  * To this end I deeply research everything about the department. Not just the faculty, their research, their courses, but how the department runs, the affiliations between departments (e.g., interdisciplinary programs, research centers run by multiple departments, the number of external faculty with second appoints in the desired department and vice-versa), standards for admission for undergrads and grad students, the quality of graduate and undergraduate students, standard expectations for grad students (first-year or prelim exams, pass/fail rates, candidacy exams, oral exams), the location (what things are there to do, are there notable cultural differences that stand out), the local environment (weather, rain, what plants/flowers grow well)... The more research is done, the more questions I am prepared to ask out of genuine curiosity. The more answers are given, the more my curiosity can guide questions.
+  * To this end I deeply research everything about the department. Not just the faculty, their research, their courses, but how the department runs, the affiliations between departments (e.g., interdisciplinary programs, research centers run by multiple departments, the number of external faculty with second appointments in the desired department and vice-versa), standards for admission for undergrads and grad students, the quality of graduate and undergraduate students, standard expectations for grad students (first-year or prelim exams, pass/fail rates, candidacy exams, oral exams), the location (what things are there to do, are there notable cultural differences that stand out), the local environment (weather, rain, what plants/flowers grow well)... The more research is done, the more questions I am prepared to ask out of genuine curiosity. The more answers are given, the more my curiosity can guide questions.
 
-## Anecdoes on what NOT to do
+## Anecdotes on what NOT to do
 
 There are easily avoidable mistakes that stand out from the interviewer's perspective. I understand that you may be exhausted at this point and it may seem like there is not much left to do, but being well-prepared at the interview stage is just as critical as any other time.
 
 * During a postdoc interview, the interviewee was perfectly able to summarize all their research and future potential directions in the allotted 3 minute time window. However, when asked about what projects they might want to work on with existing faculty, their reply was unusually short, no more than a minute. They only listed the most superficial facts, like faculty names and their fields, how they recognized my department as well-known in the field of math bio, and how they would be willing to learn new methods. It became painfully obvious that they hadn't thought much about how their work would fit with faculty despite claiming this place would be a good fit.
 
 # Career Changes
-This section has some information about transitioning form pure math to applied math, or from math/applied math to science. These are only guidelines and observations from the perspective of one person, so be sure to seek second opinions.
+This section has some information about transitioning from pure math to applied math, or from math/applied math to science. These are only guidelines and observations from the perspective of one person, so be sure to seek second opinions.
 
 ## Pure to Applied Math
 
@@ -132,7 +132,7 @@ Repeat after me: **LEARN TO WRITE, LEARN TO WRITE, LEARN TO WRITE, LEARN TO WRIT
 > How come you applied to so many places for postdocs? It is my understanding even top universities have trouble hiring postdocs. And you seem to have a great track record with lots of low-author-count papers and even an award during your PhD. Couldn't your advisors help you find something? Or were you looking for something else?
 In short, traditional math postdocs in the US are very difficult to get and I would say are often as competitive as faculty positions. Math postdocs are hired by math departments (as opposed to individuals with funding), so the postdoc must be extremely good at what they do and also show strong potential to co-author with many others in the department. They must also be reasonably good teachers and be able to carry a high teaching load (anywhere from 1-1 to 4-4, but 2-2 is common), because their primary source of funding is through teaching. These conditions alone seriously restrict potential hires, even though one department advertising one position will receive 200 applicants (give or take 100).
 
-So I've been shortlisted once or twice, but never really got a proper department postdoc. The few times I was shortlisted was because the department happened to have a distinct group in applied math that had much more control over postdoc hiring decisions. Lots of this is can be independent of who your advisor knows, since math postdocs have to appeal to everyone in the department and not just one person. If your advisor is in pure math, they can certainly have more sway than mine, who is squarely in applied math.
+So I've been shortlisted once or twice, but never really got a proper department postdoc. The few times I was shortlisted was because the department happened to have a distinct group in applied math that had much more control over postdoc hiring decisions. Lots of this can be independent of who your advisor knows, since math postdocs have to appeal to everyone in the department and not just one person. If your advisor is in pure math, they can certainly have more sway than mine, who is squarely in applied math.
 
 The only postdocs I've gotten were funded by grants, and this was only possible because I'm in applied math, which sits in an awkward (but good) position between pure math and the sciences. On the one hand, applied math people don't get as much funding as scientists with labs, but on the other hand, we tend to get more funding than pure math people and thus tend to have more postdocs.
 
@@ -145,7 +145,7 @@ Yes, it's about as crazy as you think. On the one hand, applications are done th
 # Appendix
 
 ## Postdoc Statistics
-* We recieved 357 applications two postdoc positions in Fall 2025. This should give you an idea of just how competitive math postdocs are.
+* We received 357 applications for two postdoc positions in Fall 2025. This should give you an idea of just how competitive math postdocs are.
 
 ## Key differences between math and non-math fields that are never discussed
 * Always be aware of words that seem unambiguous to you, but are viewed very differently by different fields.
