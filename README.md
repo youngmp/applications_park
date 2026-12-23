@@ -7,7 +7,7 @@ These are examples from applications that led to an interview or an offer, plus 
 | If you want | Open | Context |
 | --- | --- | --- |
 | Faculty cover letter, research university | [U of Florida (TeX)](2021_2022/cover_letters_desktop/c_u_florida.tex) | Zoom interview, campus interview, offer. Shared paragraphs are in the `doc_*` files in the same folder |
-| Faculty cover letter, PDF | [Wake Forest](2020_2021/cover_letters_tt/cover_wake_forest.pdf), [Augusta](2020_2021/cover_letters_tt/cover_augusta.pdf) | First-round interviews |
+| Faculty cover letter, PDF | [Wake Forest](2020_2021/cover_letters_tt/cover_wake_forest.pdf) | First-round interview |
 | Postdoc cover letter | [Brandeis](2018_2019/cover_letters_postdoc/cover_brandeis.pdf) | Brandeis made an offer in this cycle |
 | Research statement | [Faculty (TeX)](2021_2022/park_rs.tex), [postdoc (PDF)](2020_2021/research_statements/rs_pdoc.pdf) | |
 | Teaching statement | [Full](2021_2022/teaching/park_ts.pdf), [2 pages](2021_2022/teaching/park_ts_2page.pdf) | |
