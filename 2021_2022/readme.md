@@ -1,8 +1,8 @@
 Files here span from early Fall 2021 through Spring 2022.
 
-in cover_letters:
-* CL_fac\* are cover letters for faculty applications
-* CL_pdoc\* are for postdoc applications.
+in cover_letters_desktop:
+* c_\* are cover letters for faculty applications (this cycle was faculty only). `head.tex` is the letterhead and doc_\* are shared paragraphs.
+* The signature, the Manitoba logo and `doc_dept_enhance.tex` are not included. Letters leave a blank space for the two images. The 19 letters that use `doc_dept_enhance` need that file, or that line removed, to compile.
 
 http://notable.math.ucdavis.edu/wiki/Mathematics_Jobs_Wiki
 
@@ -12,7 +12,7 @@ Ext = Checked or applied external, sent letter requests
 CL = Checked cover letter
 RS = Checked research statement
 TS = Checked teaching statement
-Email = Emailed faculty and search committe
+Email = Emailed faculty and search committee
 FC = Checked faculty contact
 Strikethrough = Withdrawn, canceled
 

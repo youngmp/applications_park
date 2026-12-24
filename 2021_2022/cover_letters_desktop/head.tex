@@ -36,7 +36,7 @@
 %%%%
 %\vspace{-2in}
 \def\address{
-	\raisebox{0in}[0pt][0pt]{\includegraphics[width=1.2in]{logo_manitoba.png}} % Include the logo of your institution
+	\raisebox{0in}[0pt][0pt]{\IfFileExists{logo_manitoba.png}{\includegraphics[width=1.2in]{logo_manitoba.png}}{\makebox[1.2in]{}}} % Include the logo of your institution
 	\hspace{-3.31in} % Position of the institution logo, increase to move left, decrease to move right
 	\vskip -.35in~\\ % Position of the text in relation to the institution logo, increase to move down, decrease to move up
 	%\makebox[0ex][r]{\bf \Who \What }\hspace{0.08in}
@@ -83,7 +83,7 @@
 	\noindent % Stop paragraph indentation
 	#1 % Print the signature text
 	
-	\includegraphics[width=1in]{signature.png} % Whitespace between the signature text and your name%
+	\IfFileExists{signature.png}{\includegraphics[width=1in]{signature.png}}{\vspace{0.4in}} % Whitespace between the signature text and your name%
 	
 	\fromsig}
 

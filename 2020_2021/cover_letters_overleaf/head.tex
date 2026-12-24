@@ -75,7 +75,7 @@
 \noindent % Stop paragraph indentation
 #1 % Print the signature text
 
-\includegraphics[width=1in]{signature.png} % Whitespace between the signature text and your name%
+\IfFileExists{signature.png}{\includegraphics[width=1in]{signature.png}}{\vspace{0.4in}} % Whitespace between the signature text and your name%
 
 \fromsig}
 

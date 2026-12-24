@@ -1,0 +1,359 @@
+cycle,job_type,school,applied,due,furthest_stage,outcome,cover_letter
+2017-18,postdoc,Brandeis,,,,offer,
+2017-18,postdoc,Penn (auditory neuroscience lab),,,campus interview,offer,
+2017-18,postdoc,U of Houston (NIH/NSF project),,,campus interview,offer,
+2017-18,postdoc,Australia (mathematical neuroscience fellowship),,,application,no response recorded,
+2017-18,postdoc,Max Planck Institute for Brain Research,,,application,no response recorded,
+2017-18,postdoc,Northwestern,,,application,no response recorded,
+2017-18,postdoc,Princeton,,,application,no response recorded,
+2017-18,postdoc,Auckland,,,application,withdrawn,
+2017-18,postdoc,Columbia (theoretical neuroscience),,,application,withdrawn,
+2017-18,postdoc,Columbia (Grossman Center),,,application,withdrawn,
+2017-18,postdoc,NYU Courant,,,application,withdrawn,
+2017-18,postdoc,Goettingen,,,application,withdrawn,
+2017-18,postdoc,Max Planck (MPIBR),,,application,withdrawn,
+2017-18,postdoc,Penn (Bassett lab),,,application,withdrawn,
+2017-18,postdoc,Harvard (Swartz program),,,application,withdrawn,
+2017-18,postdoc,UC San Diego,,,application,withdrawn,
+2017-18,postdoc,U of Washington,,,application,withdrawn,
+2018-19,postdoc,Princeton,2018-10-01,,application,no response recorded,2018_2019/cover_letters_postdoc/cover_princeton.pdf
+2018-19,postdoc,Florida State,2019-01-22,,application,rejected,
+2018-19,postdoc,Syracuse,2019-01-22,,application,rejected,2018_2019/cover_letters_postdoc/cover_syracuse.pdf
+2018-19,postdoc,IUPUI,2019-01-22,,application,no response recorded,2018_2019/cover_letters_postdoc/cover_iupui.pdf
+2018-19,postdoc,Penn State,2019-01-22,,application,no response recorded,
+2018-19,postdoc,LSU,2019-01-24,,application,no response recorded,2018_2019/cover_letters_postdoc/cover_lsu (1).pdf
+2018-19,postdoc,UNC,2019-01-24,,application,no response recorded,2018_2019/cover_letters_postdoc/cover_unc.pdf
+2018-19,postdoc,George Washington,2019-01-25,,application,no response recorded,2018_2019/cover_letters_postdoc/cover_gwu.pdf
+2018-19,postdoc,U of Washington,2019-02-09,,application,rejected,
+2018-19,postdoc,OSU,,2018-10-15,application,rejected,2018_2019/cover_letters_postdoc/cover_osu.pdf
+2018-19,postdoc,Maryland,,2018-11-01,application,rejected,2018_2019/cover_letters_tt/postdoc_cover_maryland.pdf
+2018-19,postdoc,Oregon,,2018-11-01,application,rejected,2018_2019/cover_letters_tt/postdoc_cover_oregon.pdf
+2018-19,postdoc,GIT,,2018-11-01,application,no response recorded,
+2018-19,postdoc,U Chicago,,2018-11-01,application,rejected,2018_2019/cover_letters_postdoc/_cover_chicago.pdf
+2018-19,postdoc,UCLA,,2018-11-15,interview or shortlist,withdrawn,2018_2019/cover_letters_postdoc/cover_ucla.pdf
+2018-19,postdoc,Vanderbilt,,2018-11-15,application,rejected,2018_2019/cover_letters_postdoc/cover_vanderbilt.pdf
+2018-19,postdoc,Florida State,,2018-11-15,application,rejected,
+2018-19,postdoc,Purdue,,2018-11-15,application,rejected,2018_2019/cover_letters_postdoc/cover_purdue.pdf
+2018-19,postdoc,Arizona State,,2018-11-30,application,rejected,2018_2019/cover_letters_postdoc/_cover_asu(1).pdf
+2018-19,postdoc,UC Davis,,2018-11-30,application,rejected,2018_2019/cover_letters_postdoc/cover_ucd.pdf
+2018-19,postdoc,Connecticut,,2018-11-30,application,rejected,2018_2019/cover_letters_postdoc/_cover_connecticut.pdf
+2018-19,postdoc,Yale,,2018-11-30,application,no response recorded,2018_2019/cover_letters_postdoc/cover_yale.pdf
+2018-19,postdoc,UI Chicago,,2018-11-30,application,no response recorded,2018_2019/cover_letters_postdoc/cover_UI_chicago.pdf
+2018-19,postdoc,Fordham,,2018-11-30,application,rejected,2018_2019/cover_letters_postdoc/cover_fordham.pdf
+2018-19,postdoc,Northwestern,,2018-11-30,application,withdrawn,2018_2019/cover_letters_postdoc/cover_northwestern.pdf
+2018-19,postdoc,Tennessee,,2018-12-01,application,rejected,2018_2019/cover_letters_postdoc/cover_tennessee.pdf
+2018-19,postdoc,UI Urbana-Champaign,,2018-12-01,application,rejected,2018_2019/cover_letters_postdoc/_cover_illinois_UC(1).pdf
+2018-19,postdoc,U Michigan,,2018-12-01,application,rejected,2018_2019/cover_letters_postdoc/cover_umich.pdf
+2018-19,postdoc,Rutgers,,2018-12-01,application,rejected,2018_2019/cover_letters_postdoc/cover_rutgers.pdf
+2018-19,postdoc,UC Berkeley,,2018-12-01,application,rejected,2018_2019/cover_letters_postdoc/_cover_berkley(1).pdf
+2018-19,postdoc,Wash U St. Louis,,2018-12-01,application,rejected,2018_2019/cover_letters_postdoc/cover_washu.pdf
+2018-19,postdoc,Duke,,2018-12-01,application,no response recorded,
+2018-19,postdoc,Stanford,,2018-12-01,application,rejected,2018_2019/cover_letters_postdoc/cover_stanford.pdf
+2018-19,postdoc,Brandeis,,2018-12-01,application,rejected,
+2018-19,postdoc,UC Boulder,,2018-12-01,application,rejected,2018_2019/cover_letters_postdoc/cover_boulder.pdf
+2018-19,postdoc,Cornell,,2018-12-01,application,rejected,2018_2019/cover_letters_postdoc/cover_cornell.pdf
+2018-19,postdoc,Brandeis,,2018-12-01,interview or shortlist,offer,
+2018-19,postdoc,Brown,,2018-12-03,application,rejected,2018_2019/cover_letters_postdoc/_cover_brown(1).pdf
+2018-19,postdoc,Michigan State,,2018-12-14,application,no response recorded,
+2018-19,postdoc,MBI/OSU,,2018-12-15,application,rejected,
+2018-19,postdoc,NYU Courant,,2018-12-15,application,rejected,
+2018-19,postdoc,Rice,,2018-12-15,application,rejected,2018_2019/cover_letters_postdoc/cover_rice.pdf
+2018-19,postdoc,Indiana U Bloomington,,2018-12-15,application,rejected,2018_2019/cover_letters_postdoc/_cover_bloomington.pdf
+2018-19,postdoc,U of Utah,,2019-01-01,application,rejected,2018_2019/cover_letters_postdoc/cover_utah.pdf
+2018-19,postdoc,U of Iowa,,2019-01-01,application,no response recorded,
+2018-19,postdoc,Worcester Polytechnic,,2019-01-01,application,no response recorded,2018_2019/cover_letters_postdoc/cover_worcester.pdf
+2018-19,postdoc,Iowa State,,2019-01-01,application,no response recorded,
+2018-19,postdoc,Cal Tech,,2019-01-15,application,no response recorded,2018_2019/cover_letters_postdoc/_cover_caltech(2).pdf
+2018-19,postdoc,Dartmouth,,2019-02-01,application,rejected,2018_2019/cover_letters_postdoc/_cover_dartmouth(2).pdf
+2018-19,postdoc,Duke (lab),,2019-02-01,application,no response recorded,
+2018-19,postdoc,Colorado School of Mines,,2019-02-04,application,no response recorded,2018_2019/cover_letters_postdoc/_cover_coloradomines.pdf
+2018-19,postdoc,U of Maine,,2019-02-18,interview or shortlist,withdrawn,2018_2019/cover_letters_postdoc/cover_maine.pdf
+2018-19,postdoc,U of Alabama,,2019-03-01,application,no response recorded,
+2018-19,postdoc,Furman,2018-11-21,,application,no response recorded,
+2018-19,postdoc,Hollins,,2018-11-16,application,rejected,
+2018-19,postdoc,Trinity,,2018-12-01,application,no response recorded,2018_2019/cover_letters_postdoc/cover_trinity.pdf
+2018-19,postdoc,Amherst,,2019-02-01,interview or shortlist,withdrawn,2018_2019/cover_letters_postdoc/cover_amherst (1).pdf
+2018-19,postdoc,Gustavus Adolphus,,2019-02-01,application,rejected,2018_2019/cover_letters_postdoc/cover_adolphus.pdf
+2018-19,postdoc,Williams College,,2019-02-01,application,no response recorded,2018_2019/cover_letters_postdoc/cover_williams.pdf
+2018-19,postdoc,Carleton College,,2019-03-01,application,no response recorded,
+2018-19,postdoc,Copenhagen (DK),,2018-11-15,application,rejected,2018_2019/cover_letters_postdoc/_cover_copenhagen(1).pdf
+2018-19,postdoc,UBC (CA),,2018-11-15,application,rejected,2018_2019/cover_letters_postdoc/cover_ubc.pdf
+2018-19,postdoc,U of Victoria (CA),,2018-11-15,application,rejected,2018_2019/cover_letters_postdoc/cover_victoria.pdf
+2018-19,postdoc,Ottawa (CA),,2018-12-01,application,rejected,2018_2019/cover_letters_postdoc/cover_ottawa.pdf
+2018-19,postdoc,U Toronto (CA),,2018-12-03,interview or shortlist,withdrawn,2018_2019/cover_letters_postdoc/cover_toronto.pdf
+2018-19,postdoc,Waterloo (CA),,2018-12-31,application,no response recorded,2018_2019/cover_letters_postdoc/cover_waterloo.pdf
+2018-19,postdoc,PIMS (CA),,2019-01-13,application,rejected,2018_2019/cover_letters_postdoc/cover_PIMS.pdf
+2018-19,postdoc,Bremen (DE),,2019-03-01,application,no response recorded,
+2018-19,postdoc,Bochum (DE),,2019-03-15,application,withdrawn,
+2018-19,postdoc,Tennessee (engineering lab),,,interview or shortlist,offer,
+2018-19,faculty,Hartford,2018-11-12,,application,rejected,2018_2019/cover_letters_tt/prof_cover_hartford.pdf
+2018-19,faculty,Houston,2018-11-12,,application,no response recorded,2018_2019/cover_letters_tt/prof_cover_houston.pdf
+2018-19,faculty,UW Madison,,2018-11-01,application,no response recorded,
+2018-19,faculty,Florida State,2018-11-11,2018-11-01,application,rejected,2018_2019/cover_letters_tt/prof_cover_fsu.pdf
+2018-19,faculty,U of Florida,2018-11-12,2018-11-01,application,no response recorded,2018_2019/cover_letters_tt/prof_cover_uflorida.pdf
+2018-19,faculty,GIT,2018-11-14,2018-11-01,application,no response recorded,2018_2019/cover_letters_tt/prof_cover_git.pdf
+2018-19,faculty,Cal State Fullerton,,2018-11-04,application,rejected,
+2018-19,faculty,UCF,,2018-11-15,application,no response recorded,2018_2019/cover_letters_tt/prof_cover_ucf.pdf
+2018-19,faculty,Boston College,,2018-11-15,application,no response recorded,
+2018-19,faculty,Fordham,,2018-11-15,application,no response recorded,2018_2019/cover_letters_tt/prof_cover_fordham.pdf
+2018-19,faculty,UC Irvine,,2018-11-15,application,rejected,2018_2019/cover_letters_tt/prof_cover_irvine.pdf
+2018-19,faculty,Cal State Dominguez Hills,,2018-11-20,application,rejected,2018_2019/cover_letters_tt/prof_cover_dominguez.pdf
+2018-19,faculty,Bucknell,,2018-11-25,application,no response recorded,2018_2019/cover_letters_tt/prof_cover_bucknell.pdf
+2018-19,faculty,DigiPen,,2018-11-26,interview or shortlist,no response recorded,2018_2019/cover_letters_tt/prof_cover_digipen.pdf
+2018-19,faculty,Arizona State,,2018-11-28,application,no response recorded,2018_2019/cover_letters_tt/prof_cover_asu.pdf
+2018-19,faculty,Purdue,,2018-11-30,application,rejected,2018_2019/cover_letters_tt/prof_cover_purdue.pdf
+2018-19,faculty,Oklahoma State,,2018-11-30,application,rejected,
+2018-19,faculty,U Cincinnati,,2018-12-01,application,rejected,2018_2019/cover_letters_tt/prof_cover_cincinnati.pdf
+2018-19,faculty,George Mason,,2018-12-01,application,no response recorded,2018_2019/cover_letters_tt/prof_cover_mason.pdf
+2018-19,faculty,DePaul,,2018-12-02,application,rejected,2018_2019/cover_letters_tt/prof_cover_depaul.pdf
+2018-19,faculty,Sacramento State,,2018-12-03,application,no response recorded,2018_2019/cover_letters_tt/prof_cover_sacramento.pdf
+2018-19,faculty,Loyola,,2018-12-07,application,withdrawn,2018_2019/cover_letters_tt/prof_cover_loyola.pdf
+2018-19,faculty,UI Chicago,,2018-12-07,application,no response recorded,2018_2019/cover_letters_tt/prof_cover_UI_chicago.pdf
+2018-19,faculty,Montana,,2018-12-09,application,rejected,2018_2019/cover_letters_tt/prof_cover_montana.pdf
+2018-19,faculty,UC Riverside,,2018-12-10,,not applied,
+2018-19,faculty,Boston University,,2018-12-15,application,no response recorded,
+2018-19,faculty,Stony Brook,,2018-12-15,application,no response recorded,2018_2019/cover_letters_tt/prof_cover_stonybrook.pdf
+2018-19,faculty,San Francisco State,,2018-12-16,application,no response recorded,2018_2019/cover_letters_tt/prof_cover_san_fran.pdf
+2018-19,faculty,Adelphi,,2018-12-17,interview or shortlist,no response recorded,2018_2019/cover_letters_tt/prof_cover_adelphi.pdf
+2018-19,faculty,Drexel,,2019-01-02,application,no response recorded,2018_2019/cover_letters_tt/prof_cover_drexel.pdf
+2018-19,faculty,C of Charleston,,2019-02-28,application,no response recorded,
+2018-19,faculty,Augustana,,2018-11-01,application,no response recorded,
+2018-19,faculty,Amherst,,2018-11-13,application,no response recorded,
+2018-19,faculty,Macalester,,2018-11-15,application,rejected,2018_2019/cover_letters_tt/prof_cover_macalester.pdf
+2018-19,faculty,Mount Holyoke,,2018-11-15,application,rejected,2018_2019/cover_letters_tt/prof_cover_holyoke.pdf
+2018-19,faculty,Scripps,,2018-11-16,application,rejected,2018_2019/cover_letters_tt/prof_cover_scripps.pdf
+2018-19,faculty,Gettysburg,,2018-11-28,application,no response recorded,
+2018-19,faculty,U Toronto (CA),,2018-11-16,application,no response recorded,2018_2019/cover_letters_tt/prof_cover_toronto.pdf
+2020-21,postdoc,Bar Ilan (IL),2020-10-11,,application,rejected,
+2020-21,postdoc,Harvard,2020-10-12,,application,no response recorded,
+2020-21,postdoc,Princeton,2020-10-17,,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_princeton.tex
+2020-21,postdoc,UT Rio Grande Valley,,,,not applied,
+2020-21,postdoc,CMU/Pitt,2020-10-22,,application,rejected,
+2020-21,postdoc,UCLA,2020-11-11,,first-round interview,no response recorded,
+2020-21,postdoc,Penn State,2020-10-17,2020-10-30,application,rejected,
+2020-21,postdoc,ETH Zurich (CH),2020-10-14,2020-11-01,application,rejected,2020_2021/cover_letters_overleaf/CL_pdoc_eth_zurich.tex
+2020-21,postdoc,GIT,2020-10-14,2020-11-01,application,no response recorded,
+2020-21,postdoc,GIT,2020-10-14,2020-11-01,application,no response recorded,
+2020-21,postdoc,U Chicago,2020-10-17,2020-11-01,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_chicago.tex
+2020-21,postdoc,UC Irvine,2020-10-19,2020-11-01,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_uc_irvine.tex
+2020-21,postdoc,Cal Tech,2020-10-20,2020-11-07,application,no response recorded,
+2020-21,postdoc,U of Montreal,2020-10-20,2020-11-13,application,rejected,
+2020-21,postdoc,U of Montreal,2020-10-20,2020-11-13,application,rejected,
+2020-21,postdoc,Michigan State,2020-10-20,2020-11-15,application,rejected,
+2020-21,postdoc,Texas A&M,2020-10-19,2020-11-15,application,no response recorded,
+2020-21,postdoc,UBC (CA),2020-10-22,2020-11-15,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_ubc.tex
+2020-21,postdoc,U of Manitoba (CA),2020-10-22,2020-11-15,first-round interview,no response recorded,
+2020-21,postdoc,Copenhagen (DK),2020-10-22,2020-11-15,application,rejected,2020_2021/cover_letters_overleaf/CL_pdoc_copenhagen.tex
+2020-21,postdoc,U of Victoria (CA),2020-10-17,2020-11-20,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_victoria.tex
+2020-21,postdoc,Tulane U,2020-11-27,2020-11-27,application,no response recorded,
+2020-21,postdoc,UC Davis,2020-10-18,2020-11-30,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_uc_davis.tex
+2020-21,postdoc,Ottawa (CA),2020-11-03,2020-11-30,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_ottawa.tex
+2020-21,postdoc,UCSB,2020-11-13,2020-11-30,application,no response recorded,
+2020-21,postdoc,U Pitt,2020-11-13,2020-11-30,first-round interview,rejected,2020_2021/cover_letters_overleaf/CL_pdoc_pitt.tex
+2020-21,postdoc,Michigan State,2020-10-22,2020-12-01,application,no response recorded,
+2020-21,postdoc,UW Madison,2020-10-22,2020-12-01,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_madison.tex
+2020-21,postdoc,Cal Tech,2020-10-12,2020-12-01,application,no response recorded,
+2020-21,postdoc,Cal Tech,2020-10-12,2020-12-01,application,no response recorded,
+2020-21,postdoc,Cal Tech,2020-10-12,2020-12-01,application,no response recorded,
+2020-21,postdoc,Cornell,2020-10-14,2020-12-01,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_cornell.tex
+2020-21,postdoc,Duke,2020-10-14,2020-12-01,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_duke.tex
+2020-21,postdoc,Harvard,2020-10-14,2020-12-01,application,no response recorded,
+2020-21,postdoc,MIT,2020-10-14,2020-12-01,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_mit.tex
+2020-21,postdoc,Stanford,2020-10-19,2020-12-01,application,rejected,2020_2021/cover_letters_overleaf/CL_pdoc_stanford.tex
+2020-21,postdoc,Yale,2020-10-17,2020-12-01,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_yale.tex
+2020-21,postdoc,Rutgers,2020-11-05,2020-12-01,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_rutgers.tex
+2020-21,postdoc,Columbia,2020-11-02,2020-12-01,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_columbia.tex
+2020-21,postdoc,Vanderbilt,2020-11-07,2020-12-01,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_vanderbilt.tex
+2020-21,postdoc,U of Minnesota,2020-10-22,2020-12-01,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_minnesota.tex
+2020-21,postdoc,Berkeley,2020-11-07,2020-12-01,application,rejected,
+2020-21,postdoc,U of Arizona,2020-11-07,2020-12-01,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_arizona.tex
+2020-21,postdoc,PIMS,2020-11-29,2020-12-01,application,offer,
+2020-21,postdoc,Penn State,2020-12-04,2020-12-01,application,no response recorded,
+2020-21,postdoc,UI Chicago,2020-11-08,2020-12-04,application,withdrawn or search cancelled,2020_2021/cover_letters_overleaf/CL_pdoc_uic.tex
+2020-21,postdoc,Brown,2020-10-12,2020-12-07,application,rejected,
+2020-21,postdoc,U Michigan,2020-10-22,2020-12-15,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_umich.tex
+2020-21,postdoc,NYU Courant,2020-11-01,2020-12-20,application,no response recorded,
+2020-21,postdoc,NYU Courant,2020-12-07,2020-12-20,application,no response recorded,
+2020-21,postdoc,Fields Institute (CA),2020-10-14,2020-12-31,application,no response recorded,
+2020-21,postdoc,U of Georgia,2020-10-26,2020-12-31,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_u_georgia.tex
+2020-21,postdoc,U of Calgary,2020-10-22,2021-01-01,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_calgary.tex
+2020-21,postdoc,McMaster U,2020-11-08,2021-01-01,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_mcmaster.tex
+2020-21,postdoc,U of Utah,2020-12-29,2021-01-01,application,rejected,2020_2021/cover_letters_overleaf/CL_pdoc_utah.tex
+2020-21,postdoc,Brown,2020-10-12,2021-01-03,application,rejected,
+2020-21,postdoc,Brown,2020-11-08,2021-01-03,application,rejected,
+2020-21,postdoc,U Penn,2020-10-22,2021-01-04,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_upenn.tex
+2020-21,postdoc,U of Oklahoma,2020-10-22,2021-01-10,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_oklahoma.tex
+2020-21,postdoc,Dartmouth,2020-10-14,2021-01-11,application,rejected,
+2020-21,postdoc,Dartmouth,2020-10-14,2021-01-11,application,rejected,
+2020-21,postdoc,Queen's U (CA),2020-10-20,2021-01-15,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_queens_u.tex
+2020-21,postdoc,Rice,2020-10-17,2021-01-31,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_rice.tex
+2020-21,postdoc,U North Texas,2020-11-08,2021-01-31,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_unt.tex
+2020-21,postdoc,Lehigh,2021-01-18,2021-01-31,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_lehigh.tex
+2020-21,postdoc,SUNY Buffalo,2021-01-28,2021-01-31,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_suny_buffalo.tex
+2020-21,postdoc,Amherst,2021-01-18,2021-02-01,application,no response recorded,2020_2021/cover_letters_overleaf/CL_pdoc_amherst.tex
+2020-21,postdoc,Rochester IT,2021-01-18,2021-02-15,application,no response recorded,
+2020-21,postdoc,Florida State,2021-02-15,2021-03-01,application,no response recorded,
+2020-21,postdoc,U Cincinnati,,2021-03-02,,not applied,
+2020-21,postdoc,Oklahoma State,,2021-03-12,,not applied,
+2020-21,postdoc,Pepperdine U,,2021-03-12,,not applied,
+2020-21,postdoc,University of Virginia,,2021-03-13,,not applied,
+2020-21,postdoc,Wesleyan University,,2021-03-31,,not applied,
+2020-21,postdoc,WVU,,2021-04-01,,not applied,
+2020-21,postdoc,Utah State,,2021-04-10,,not applied,
+2020-21,faculty,Clarkson University,2020-11-10,,application,no response recorded,2020_2021/cover_letters_overleaf/CL_fac_clarkson.tex
+2020-21,faculty,UT Rio Grande Valley,2021-01-26,,application,no response recorded,2020_2021/cover_letters_overleaf/CL_fac_utrgv.tex
+2020-21,faculty,Gustavus Adolphus,2020-10-12,2020-10-12,application,rejected,
+2020-21,faculty,NC State,2020-10-14,2020-10-15,first-round interview,rejected,2020_2021/cover_letters_overleaf/CL_fac_nc_state.tex
+2020-21,faculty,Cornell,2020-10-14,2020-10-16,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_cornell.tex
+2020-21,faculty,Rutgers,2020-10-12,2020-11-01,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_rutgers.tex
+2020-21,faculty,Swarthmore,2020-10-17,2020-11-01,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_swarthmore.tex
+2020-21,faculty,Texas A&M,2020-10-19,2020-11-01,application,rejected,
+2020-21,faculty,U of Maryland,2020-10-16,2020-11-01,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_umd.tex
+2020-21,faculty,Berkeley,2020-10-17,2020-11-01,application,rejected,
+2020-21,faculty,U Chicago,2020-10-15,2020-11-01,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_chicago.tex
+2020-21,faculty,Michigan Tech,2020-10-26,2020-11-01,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_michigan_tech.tex
+2020-21,faculty,Notre Dame,2020-10-19,2020-11-01,application,no response recorded,2020_2021/cover_letters_overleaf/CL_fac_notre_dame.tex
+2020-21,faculty,UC Irvine,2020-10-18,2020-11-01,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_uc_irvine.tex
+2020-21,faculty,Aurora,2020-10-19,2020-11-01,application,no response recorded,2020_2021/cover_letters_overleaf/CL_fac_aurora.tex
+2020-21,faculty,UT Austin,2020-10-22,2020-11-01,application,no response recorded,
+2020-21,faculty,UT Austin,2020-10-31,2020-11-01,application,no response recorded,
+2020-21,faculty,NYU Courant,2020-10-14,2020-11-08,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_courant.tex
+2020-21,faculty,Wake Forest,2020-10-12,2020-11-15,first-round interview,no response recorded,2020_2021/cover_letters_overleaf/CL_fac_wake_forest.tex
+2020-21,faculty,U of Washington,2020-10-19,2020-11-15,application,rejected,
+2020-21,faculty,Bowdoin College,2020-10-24,2020-11-15,first-round interview,rejected,2020_2021/cover_letters_overleaf/CL_fac_bowdoin.tex
+2020-21,faculty,UNLV,2020-10-17,2020-11-20,application,no response recorded,2020_2021/cover_letters_overleaf/CL_fac_unlv.tex
+2020-21,faculty,Washington & Lee U,2020-10-19,2020-11-20,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_washington_lee.tex
+2020-21,faculty,USC,2020-10-22,2020-11-20,application,withdrawn or search cancelled,2020_2021/cover_letters_overleaf/CL_fac_usc.tex
+2020-21,faculty,Waterloo (CA),2020-10-15,2020-11-30,application,no response recorded,
+2020-21,faculty,Southern Connecticut State,2020-10-17,2020-11-30,application,no response recorded,2020_2021/cover_letters_overleaf/CL_fac_southern_conn.tex
+2020-21,faculty,Beloit College,2020-10-19,2020-11-30,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_beloit.tex
+2020-21,faculty,UBC (CA),2020-10-22,2020-11-30,application,no response recorded,
+2020-21,faculty,U Toronto (CA),2020-10-22,2020-11-30,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_utoronto.tex
+2020-21,faculty,Stevens Inst. of Tech,2020-10-15,2020-11-30,application,withdrawn or search cancelled,2020_2021/cover_letters_overleaf/CL_fac_stevens.tex
+2020-21,faculty,U of Alabama,2020-11-03,2020-12-01,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_alabama.tex
+2020-21,faculty,George Mason,2020-10-14,2020-12-01,application,no response recorded,2020_2021/cover_letters_overleaf/CL_fac_george_mason.tex
+2020-21,faculty,MIT,2020-10-14,2020-12-01,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_mit.tex
+2020-21,faculty,Cal Tech,2020-11-03,2020-12-01,application,rejected,
+2020-21,faculty,UC Santa Cruz,2020-10-23,2020-12-01,application,no response recorded,
+2020-21,faculty,Ottawa (CA),2020-10-15,2020-12-01,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_ottawa.tex
+2020-21,faculty,Emory,2020-11-03,2020-12-01,application,no response recorded,2020_2021/cover_letters_overleaf/CL_fac_emory.tex
+2020-21,faculty,UCLA,2020-11-03,2020-12-01,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_ucla.tex
+2020-21,faculty,Wash U St. Louis,2020-11-24,2020-12-01,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_wash_u_st_louis.tex
+2020-21,faculty,Kennesaw State,2020-11-04,2020-12-02,first-round interview,no response recorded,2020_2021/cover_letters_overleaf/CL_fac_kennesaw_state.tex
+2020-21,faculty,Colorado Springs,2020-11-03,2020-12-07,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_colorado_springs.tex
+2020-21,faculty,CMU,2020-11-04,2020-12-07,application,no response recorded,2020_2021/cover_letters_overleaf/CL_fac_cmu.tex
+2020-21,faculty,Linfield University,2020-11-23,2020-12-07,application,no response recorded,2020_2021/cover_letters_overleaf/CL_fac_linfield.tex
+2020-21,faculty,Purdue,2020-12-02,2020-12-07,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_purdue.tex
+2020-21,faculty,Simpson College,2020-11-04,2020-12-10,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_simpson.tex
+2020-21,faculty,Dartmouth,2020-10-11,2020-12-15,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_dartmouth.tex
+2020-21,faculty,UC Davis,2020-12-02,2020-12-15,application,no response recorded,2020_2021/cover_letters_overleaf/CL_fac_uc_davis.tex
+2020-21,faculty,Western U (CA),2020-11-04,2020-12-16,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_western.tex
+2020-21,faculty,Waterloo (CA),2020-12-03,2020-12-23,application,no response recorded,
+2020-21,faculty,U North Texas,2020-11-05,2020-12-31,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_unt.tex
+2020-21,faculty,Brandeis,2020-12-15,2020-12-31,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_brandeis.tex
+2020-21,faculty,OSU,2020-10-14,2021-01-01,application,withdrawn or search cancelled,2020_2021/cover_letters_overleaf/CL_fac_osu.tex
+2020-21,faculty,U of Washington,2020-12-29,2021-01-04,application,rejected,
+2020-21,faculty,Cooper Union,2020-10-15,2021-01-04,application,no response recorded,2020_2021/cover_letters_overleaf/CL_fac_cooperu.tex
+2020-21,faculty,Oakland University,2020-11-07,2021-01-06,application,no response recorded,2020_2021/cover_letters_overleaf/CL_fac_oakland.tex
+2020-21,faculty,Augusta U,2021-01-06,2021-01-08,first-round interview,no response recorded,2020_2021/cover_letters_overleaf/CL_fac_augusta.tex
+2020-21,faculty,UNBC (CA),2020-11-07,2021-01-15,application,no response recorded,2020_2021/cover_letters_overleaf/CL_fac_unbc.tex
+2020-21,faculty,Ohio Wesleyan,2021-01-05,2021-01-15,application,rejected,
+2020-21,faculty,UC Santa Cruz,2021-01-06,2021-01-15,application,no response recorded,
+2020-21,faculty,U of Oklahoma,2021-01-07,2021-01-15,application,no response recorded,2020_2021/cover_letters_overleaf/CL_fac_u_oklahoma.tex
+2020-21,faculty,U of Georgia,2021-01-19,2021-01-21,application,rejected,2020_2021/cover_letters_overleaf/CL_fac_u_georgia.tex
+2020-21,faculty,A&M Corpus Christi,2021-01-19,2021-01-29,application,no response recorded,
+2020-21,faculty,UC Boulder,2021-01-19,2021-01-30,application,no response recorded,2020_2021/cover_letters_overleaf/CL_fac_uc_boulder.tex
+2020-21,faculty,U of Florida,2021-01-20,2021-01-31,application,no response recorded,2020_2021/cover_letters_overleaf/CL_fac_u_florida.tex
+2020-21,faculty,U of South Alabama,2021-01-25,2021-02-01,application,no response recorded,2020_2021/cover_letters_overleaf/CL_fac_u_south_alabama.tex
+2020-21,faculty,Calgary (CA),2021-02-15,2021-02-15,application,no response recorded,
+2020-21,faculty,Colgate U,,2021-03-01,,not applied,
+2020-21,faculty,U of Maine,,2021-03-22,,not applied,
+2020-21,faculty,Bridge to Independence Award,,2021-04-05,,not applied,
+2020-21,faculty,UT Mississauga,,2021-04-05,,not applied,
+2021-22,faculty,CUNY-Lehman,2021-10-02,,application,rejected,2021_2022/cover_letters_desktop/c_cuny_lehman.tex
+2021-22,faculty,Berry College,2021-10-02,,first-round interview,withdrawn,2021_2022/cover_letters_desktop/c_berry.tex
+2021-22,faculty,C of Charleston,2021-10-02,,application,no response recorded,2021_2022/cover_letters_desktop/c_c_charleston.tex
+2021-22,faculty,NJIT,2021-10-02,,application,no response recorded,2021_2022/cover_letters_desktop/c_njit.tex
+2021-22,faculty,Cornell,2021-09-22,2021-10-01,application,rejected,2021_2022/cover_letters_desktop/c_cornell.tex
+2021-22,faculty,Furman,2022-02-22,2021-10-01,application,no response recorded,2021_2022/cover_letters_desktop/c_furman.tex
+2021-22,faculty,Emory Oxford,2021-10-03,2021-10-04,application,no response recorded,2021_2022/cover_letters_desktop/c_emory_u_oxford.tex
+2021-22,faculty,NC State,2021-10-06,2021-10-08,application,no response recorded,
+2021-22,faculty,College of Wooster,2021-10-06,2021-10-08,application,no response recorded,2021_2022/cover_letters_desktop/c_c_wooster.tex
+2021-22,faculty,Cal State Long Beach,2021-09-21,2021-10-15,application,no response recorded,2021_2022/cover_letters_desktop/c_csu_long_beach.tex
+2021-22,faculty,Cal State East Bay,2021-09-20,2021-10-15,application,no response recorded,2021_2022/cover_letters_desktop/c_csu_east_bay.tex
+2021-22,faculty,NC State,2021-10-03,2021-10-15,application,no response recorded,
+2021-22,faculty,U of Maine,2021-10-03,2021-10-15,application,rejected,2021_2022/cover_letters_desktop/c_u_maine.tex
+2021-22,faculty,Smith College,2021-10-04,2021-10-15,application,no response recorded,2021_2022/cover_letters_desktop/c_smith.tex
+2021-22,faculty,UNC Charlotte,2021-10-06,2021-10-18,application,no response recorded,2021_2022/cover_letters_desktop/c_unc_charlotte.tex
+2021-22,faculty,Texas State San Marcos,2021-10-06,2021-10-20,application,no response recorded,2021_2022/cover_letters_desktop/c_texas_state_san_marcos.tex
+2021-22,faculty,Grinnell,2021-10-09,2021-10-24,application,rejected,2021_2022/cover_letters_desktop/c_grinnell.tex
+2021-22,faculty,Ohio Wesleyan,2021-10-09,2021-10-25,application,no response recorded,2021_2022/cover_letters_desktop/c_ohio_weslyan.tex
+2021-22,faculty,Lehigh University,2021-10-09,2021-10-25,application,no response recorded,2021_2022/cover_letters_desktop/c_lehigh.tex
+2021-22,faculty,UI Chicago,2021-10-09,2021-10-27,application,no response recorded,2021_2022/cover_letters_desktop/c_ui_chicago.tex
+2021-22,faculty,Oklahoma State,2021-10-11,2021-10-31,application,no response recorded,2021_2022/cover_letters_desktop/c_ok_state.tex
+2021-22,faculty,Swarthmore,2021-10-11,2021-10-31,application,no response recorded,2021_2022/cover_letters_desktop/c_swarthmore.tex
+2021-22,faculty,U Chicago,2021-10-11,2021-11-01,application,no response recorded,2021_2022/cover_letters_desktop/c_uchicago.tex
+2021-22,faculty,Bard College,2021-09-20,2021-11-01,application,no response recorded,2021_2022/cover_letters_desktop/c_bard.tex
+2021-22,faculty,U of Maryland,2021-10-12,2021-11-01,application,no response recorded,2021_2022/cover_letters_desktop/c_u_maryland.tex
+2021-22,faculty,Oregon State,2021-10-31,2021-11-01,application,no response recorded,2021_2022/cover_letters_desktop/c_oregon_state.tex
+2021-22,faculty,U of South Carolina,2021-10-21,2021-11-01,application,no response recorded,2021_2022/cover_letters_desktop/c_u_south_carolina.tex
+2021-22,faculty,UW Madison,2021-10-21,2021-11-01,application,no response recorded,2021_2022/cover_letters_desktop/c_uw_madison.tex
+2021-22,faculty,Colby College,2021-10-02,2021-11-01,application,rejected,2021_2022/cover_letters_desktop/c_colby.tex
+2021-22,faculty,Florida State,2021-10-21,2021-11-01,application,no response recorded,
+2021-22,faculty,Florida State,2021-10-21,2021-11-01,campus interview,withdrawn,
+2021-22,faculty,Rochester IT,2021-10-21,2021-11-01,application,no response recorded,2021_2022/cover_letters_desktop/c_rochester_it.tex
+2021-22,faculty,Texas A&M,2021-10-21,2021-11-01,application,no response recorded,
+2021-22,faculty,Rutgers,2021-10-22,2021-11-01,application,no response recorded,2021_2022/cover_letters_desktop/c_rutgers.tex
+2021-22,faculty,U of Florida,2021-10-22,2021-11-01,campus interview,offer,
+2021-22,faculty,U of Florida,2021-10-25,2021-11-01,application,no response recorded,
+2021-22,faculty,UT Austin,2021-10-22,2021-11-01,application,no response recorded,2021_2022/cover_letters_desktop/c_ut_austin.tex
+2021-22,faculty,Auburn,2021-10-25,2021-11-01,application,no response recorded,
+2021-22,faculty,Auburn,2021-10-25,2021-11-01,application,no response recorded,
+2021-22,faculty,St. Lawrence U,2021-10-25,2021-11-01,application,rejected,2021_2022/cover_letters_desktop/c_st_lawrence.tex
+2021-22,faculty,ND State,2021-10-26,2021-11-01,application,no response recorded,2021_2022/cover_letters_desktop/c_nd_state.tex
+2021-22,faculty,UNC Chapel Hill,2021-10-26,2021-11-01,application,no response recorded,
+2021-22,faculty,Purdue,2021-10-26,2021-11-01,application,no response recorded,2021_2022/cover_letters_desktop/c_purdue.tex
+2021-22,faculty,U of Utah,2021-10-26,2021-11-01,application,no response recorded,2021_2022/cover_letters_desktop/c_u_utah.tex
+2021-22,faculty,Duke,2021-10-27,2021-11-04,application,no response recorded,
+2021-22,faculty,Emory,2021-10-31,2021-11-05,application,no response recorded,2021_2022/cover_letters_desktop/c_emory.tex
+2021-22,faculty,Arizona State,2021-10-02,2021-11-05,application,rejected,
+2021-22,faculty,SUNY Buffalo,2021-10-31,2021-11-05,application,no response recorded,2021_2022/cover_letters_desktop/c_suny_buffalo.tex
+2021-22,faculty,Cal State LA,2021-10-02,2021-11-07,application,rejected,2021_2022/cover_letters_desktop/c_csu_la.tex
+2021-22,faculty,Arizona State,2021-10-02,2021-11-08,application,rejected,
+2021-22,faculty,Carleton College,2021-09-21,2021-11-08,application,rejected,2021_2022/cover_letters_desktop/c_carleton.tex
+2021-22,faculty,Duke,2021-10-31,2021-11-09,application,no response recorded,
+2021-22,faculty,Clemson,2021-10-31,2021-11-10,application,no response recorded,2021_2022/cover_letters_desktop/c_celmson.tex
+2021-22,faculty,UNC Chapel Hill,2021-10-31,2021-11-10,application,no response recorded,
+2021-22,faculty,U of Montreal,2021-10-31,2021-11-14,application,no response recorded,2021_2022/cover_letters_desktop/c_u_montreal.tex
+2021-22,faculty,CMU,2021-10-03,2021-11-15,application,no response recorded,2021_2022/cover_letters_desktop/c_cmu.tex
+2021-22,faculty,Drexel,2021-10-31,2021-11-15,application,no response recorded,2021_2022/cover_letters_desktop/c_drexel.tex
+2021-22,faculty,Columbia,2021-10-03,2021-11-15,application,no response recorded,2021_2022/cover_letters_desktop/c_columbia.tex
+2021-22,faculty,GIT,2021-11-01,2021-11-15,application,no response recorded,2021_2022/cover_letters_desktop/c_git.tex
+2021-22,faculty,Georgia State,2021-11-02,2021-11-15,application,no response recorded,2021_2022/cover_letters_desktop/c_georgia_state.tex
+2021-22,faculty,Loyola Marymount,2021-11-03,2021-11-15,application,no response recorded,2021_2022/cover_letters_desktop/c_loyola_marymount.tex
+2021-22,faculty,Vassar College,2021-10-03,2021-11-15,application,rejected,2021_2022/cover_letters_desktop/c_vassar.tex
+2021-22,faculty,Missouri State,2021-11-03,2021-11-15,application,rejected,2021_2022/cover_letters_desktop/c_missouri_state.tex
+2021-22,faculty,U St. Thomas,2021-11-03,2021-11-15,application,no response recorded,2021_2022/cover_letters_desktop/c_u_st_thomas.tex
+2021-22,faculty,WVU,2021-11-03,2021-11-15,campus interview,withdrawn,2021_2022/cover_letters_desktop/c_wvu.tex
+2021-22,faculty,UI Urbana-Champaign,2021-11-03,2021-11-15,application,no response recorded,2021_2022/cover_letters_desktop/c_ui_urbana_champaign.tex
+2021-22,faculty,Loyola U,2021-11-04,2021-11-15,application,no response recorded,2021_2022/cover_letters_desktop/c_loyola_chicago.tex
+2021-22,faculty,UMass Amherst,2021-11-10,2021-11-15,application,no response recorded,2021_2022/cover_letters_desktop/c_umass_amherst.tex
+2021-22,faculty,NYU Courant,2021-11-15,2021-11-15,application,no response recorded,
+2021-22,faculty,U of Georgia,2021-11-15,2021-11-15,application,no response recorded,2021_2022/cover_letters_desktop/c_u_georgia.tex
+2021-22,faculty,U Pitt,2021-11-28,2021-11-15,campus interview,withdrawn,2021_2022/cover_letters_desktop/c_pitt.tex
+2021-22,faculty,Middle TN U,2021-11-15,2021-11-22,application,rejected,2021_2022/cover_letters_desktop/c_middle_tn_u.tex
+2021-22,faculty,U Toronto,2021-11-16,2021-11-25,application,no response recorded,2021_2022/cover_letters_desktop/c_u_toronto.tex
+2021-22,faculty,Queen's U,2021-11-16,2021-11-26,application,no response recorded,2021_2022/cover_letters_desktop/c_queens_u.tex
+2021-22,faculty,Elon U,2021-11-19,2021-11-30,application,rejected,2021_2022/cover_letters_desktop/c_elon_u.tex
+2021-22,faculty,Florida State,2021-10-21,2021-11-30,application,no response recorded,
+2021-22,faculty,Louisiana State U,2021-11-19,2021-12-01,application,no response recorded,2021_2022/cover_letters_desktop/c_lsu.tex
+2021-22,faculty,Utah State,2021-11-19,2021-12-01,application,rejected,2021_2022/cover_letters_desktop/c_utah_state.tex
+2021-22,faculty,George Mason,2021-11-22,2021-12-01,application,no response recorded,2021_2022/cover_letters_desktop/c_george_mason.tex
+2021-22,faculty,Tulane U,2021-11-22,2021-12-01,first-round interview,rejected,2021_2022/cover_letters_desktop/c_tulane.tex
+2021-22,faculty,Colorado School of Mines,2021-11-22,2021-12-01,first-round interview,withdrawn,2021_2022/cover_letters_desktop/c_colorado_school_of_mines.tex
+2021-22,faculty,Mississippi State,2021-11-22,2021-12-01,application,no response recorded,2021_2022/cover_letters_desktop/c_mississippi_state.tex
+2021-22,faculty,Oakland U,2021-11-19,2021-12-01,campus interview,withdrawn,2021_2022/cover_letters_desktop/c_oakland_u.tex
+2021-22,faculty,Brown,2021-11-22,2021-12-06,application,no response recorded,2021_2022/cover_letters_desktop/c_brown.tex
+2021-22,faculty,Worcester Polytechnic,2021-11-23,2021-12-10,application,rejected,2021_2022/cover_letters_desktop/c_worcester_polytechnic.tex
+2021-22,faculty,Colgate U,2021-11-25,2021-12-15,application,no response recorded,2021_2022/cover_letters_desktop/c_colgate_u.tex
+2021-22,faculty,U of Oklahoma,2021-11-28,2022-01-01,application,no response recorded,2021_2022/cover_letters_desktop/c_u_oklahoma.tex
